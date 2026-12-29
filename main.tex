@@ -2676,8 +2676,26 @@ gamma ratio and test the lateral multipliers, sheet offsets and stationary
 points. The contour arguments, asymptotic estimates and genericity
 conclusions are proved analytically.
 
+\section*{Formalization}
+The Lean~4 library \texttt{Covers} proves a criterion for the reduced
+discriminant given a spanning family of distinct irreducible invariant
+subspaces on which the operator acts by scalars. It also relates fixed
+dimensions to permutation characters under explicit hypotheses on the
+level maps. The finite group calculations include the characteristic
+quotient in genus two and a genus-three marking made from powers of a
+primitive ninth root. The latter gives a different witness from the
+coordinate table in Appendix~\ref{appG}.
+
+The formal proofs also cover parts of the avoidance, tracking, coefficient
+extraction and sampling arguments. They leave open the construction of
+the spectral family, the transfer of a repeated root through the pinch
+and the rank of the actual resolvent variations. Each of the nine
+numbered results has only partial coverage. The three graph models
+in Appendix~\ref{appF} and the table in Appendix~\ref{appG} are checked
+separately by the Python script.
+
 \section*{Author contributions and use of AI}
-Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean 4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.
 
 \begin{thebibliography}{99}
 \bibitem{ALLM}

@@ -3,7 +3,7 @@
   "upload_type": "publication",
   "publication_type": "preprint",
   "publication_date": "2026-12-29",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "creators": [
     {
       "name": "Peng, Qian",
@@ -14,7 +14,7 @@
       "orcid": "0009-0008-3096-1669"
     }
   ],
-  "description": "For a generic closed hyperbolic surface of genus at least three, every real Laplace eigenspace on every connected finite regular unbranched cover is irreducible under the deck group. A single residual set of full measure in marked Teichmüller space works for all covers with the pullback metric. In genus two a fixed finite regular cover has a reducible eigenspace for every base metric. We follow a hypothetical repeated eigenvalue while pinching one separating geodesic. Comparing two continuations of the collar solutions transfers the repetition to independent changes of finitely many Fourier modes, each shared by all sheets. At negative energy, the distances and endpoints of geodesic returns distinguish enough entries of the resolvent to contradict this repetition. On the same generic set, two finite covers are isospectral exactly when their permutation characters agree in a common regular refinement.",
+  "description": "For a generic closed hyperbolic surface of genus at least three, every real Laplace eigenspace on every connected finite regular unbranched cover is irreducible under the deck group. A single residual set of full measure in marked Teichmüller space works for all covers with the pullback metric. In genus two a fixed finite regular cover has a reducible eigenspace for every base metric. We follow a hypothetical repeated eigenvalue while pinching one separating geodesic. Comparing two continuations of the collar solutions transfers the repetition to independent changes of finitely many Fourier modes, each shared by all sheets. At negative energy, the distances and endpoints of geodesic returns distinguish enough entries of the resolvent to contradict this repetition. On the same generic set, two finite covers are isospectral exactly when their permutation characters agree in a common regular refinement. The partial Stage-1 archive EquivariantSimpleSpectrum-lean4-stage1-v102.tar.gz formalizes algebraic multiplicity criteria applicable across Schur types, finite-field genus-three marking relations and finite group model checks in the Lean 4 library Covers, with all nine numbered results only partially covered and the spectral and analytic proofs incomplete in Lean 4.",
   "keywords": [
     "hyperbolic surfaces",
     "Teichmüller space",
