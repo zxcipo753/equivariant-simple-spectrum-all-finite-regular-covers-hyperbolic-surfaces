@@ -12,13 +12,14 @@
 \newcommand{\paper}[2]{\href{https://doi.org/#1}{\emph{#2}}}
 \newcommand{\doi}[1]{\href{https://doi.org/10.5281/zenodo.#1}{doi:10.5281/zenodo.#1}}
 \setlength{\emergencystretch}{1.5em}
+\hyphenation{Antigravity}
 \clubpenalty=8000
 \widowpenalty=8000
 \displaywidowpenalty=8000
 \raggedbottom
 \title{\LARGE\bfseries Equivariant simplicity of the Laplacian on all finite\\
 regular covers of generic closed hyperbolic surfaces}
-\author{Qian Peng\thanks{Corresponding author: \texttt{qianpeng@student.unimelb.edu.au}} \and Peiwei Wu}
+\author{Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{\texttt{qianpeng@student.unimelb.edu.au}}.} \and Peiwei Wu}
 \date{December 29, 2026}
 
 \begin{document}
@@ -90,11 +91,21 @@ Uhlenbeck's generic simplicity theorem \cite{U} concerns variation of
 the Riemannian metric. For normal covers Zelditch \cite[Theorem~A]{Z}
 obtained generic irreducibility under a dimension hypothesis comparing
 the manifold dimension with the degrees of the real irreducibles.
+Morozov and Shelukhin \cite[Theorems~1 and~4]{MS} prove generic real
+irreducibility for finite group actions on closed manifolds of dimension
+at least two when the smooth invariant metric varies. For the conformal
+Laplacian they obtain the same conclusion at nonzero eigenvalues even
+within a fixed conformal class \cite[Theorem~6]{MS}. On surfaces this
+operator is the Laplace--Beltrami operator.
+Brito and Marrocos \cite[Theorems~1 and~3]{BM}
+study generic connections and invariant principal-bundle metrics.
+
 Here the surface dimension is two and the representation degrees are
-unbounded. Moreover, a residual set of smooth invariant metrics can miss
-the whole locus of pullbacks of curvature \(-1\) metrics. Even for one
-cover the ambient genericity statement therefore does not give the
-assertion on \(\mathcal T_g\).
+unbounded. In a given conformal class on our base there is just one
+metric of curvature \(-1\), so these parameter spaces do not supply the
+deformations used here. Even for one cover, a residual set of smooth
+invariant metrics can miss the whole locus of hyperbolic pullbacks
+from \(\mathcal T_g\).
 
 Sunada's theorem \cite{Su} gives the sufficient condition in
 Corollary~\ref{sunada}. Pesce \cite{Pe} proved a generic converse for
@@ -105,10 +116,14 @@ also distinguishes inequivalent orthogonal twists of finite image at
 infinitely many spectral levels.
 
 The trivial quotient recovers the scalar conclusion of \cite{PW}.
-The genus-two scalar argument of \cite[\S\S 3 and 5]{WP} motivates the
-branch estimate and the two continuations in Appendix~\ref{appC}.
-We include their proofs for a shrinking cuff of arbitrary finite
-holonomy. The limiting cusp problems may have eigenfunctions or
+Finite limits of eigenvalue branches in hyperbolic degeneration were
+studied by Wolpert \cite{Wo} and Judge \cite{J}. The scalar arguments
+in \cite[\S\S 5--7]{PW} and \cite[\S\S 3 and 5]{WP} motivate the
+tracking and lateral comparison below. Related finite-frequency
+variations occur in our work on cusped covers \cite[\S\S 2--10]{PWC}.
+We give the proofs here for a shrinking cuff of arbitrary finite
+holonomy, with each variation shared across all sheets.
+The limiting cusp problems may have eigenfunctions or
 threshold solutions. No generic assertion about a limiting surface
 enters the argument.
 
@@ -146,7 +161,7 @@ Appendices~\ref{appC} and~\ref{appD}, and Lemma~\ref{rank}. Appendix~\ref{appF} 
 that illustrate the difference between ordinary and reduced multiplicity.
 We use the collar and hexagon formulas as in \cite{B}, analytic
 perturbation as in \cite{K}, and the gamma and hypergeometric identities
-in \cite[\S\S 5.5, 15.8]{DLMF}.
+in \cite[\S\S 5.5 and 15.8, Eq.~15.4.20]{DLMF}.
 
 \section{Real multiplicities and analytic continuation}\label{reduction}
 
@@ -609,6 +624,15 @@ finite quotients have equal twisted Laplace spectra with multiplicities
 exactly when they are equivalent. In particular, finite covers of such
 a base are isospectral exactly when their permutation characters agree
 in a common finite regular refinement. The proof in Section~A.7 compares whole spectra. The passage to individual levels occupies Sections~\ref{reduction}--\ref{finish}.
+
+Aougab, Lahn, Loving and Miller \cite{ALLM} exhibit curves without
+length twins among certain products of powers of simple curves. Here we
+prescribe the image in an arbitrary finite quotient. On a known marked
+closed hyperbolic surface where distinct unoriented simple closed
+geodesics have distinct lengths, Helminen \cite[Theorem~4.1]{H}
+recovers flat \(\mathrm{SU}(2)\) holonomy up to conjugacy from one full
+bundle spectrum. Section~A.7 treats real orthogonal twists of arbitrary
+dimension with finite image.
 
 \subsection{Twist and arc coordinates}
 
@@ -1138,10 +1162,12 @@ integer translates and candidate length competitors, proves the lemma.
 
 
 \section{Following an eigenvalue as one cuff shrinks}\label{appC}
-We give the analytic details needed for the separating cut. The
-surface is always closed for positive parameter. The argument uses
-the classical one-parameter analytic perturbation theorem and
-elementary collar estimates. In particular it does not assume any
+Judge \cite[Example~1.1 and Theorem~1.2]{J} treats finite limits of
+eigenvalue branches for a class of degenerations that includes the
+hyperbolic collar. We give a direct proof for the lifted collars of
+our separating cut. The surface remains closed for every positive
+parameter. We use the classical one-parameter analytic perturbation
+theorem and elementary collar estimates, without assuming any
 simplicity or absence theorem for the limiting cusps.
 
 \subsection{Metrics and tracking}
@@ -1362,8 +1388,9 @@ At the waist the value and the derivative in the radial direction
        \frac{\Gamma(-1/2)}{\prod_\pm\Gamma((s\pm\mathrm i k)/2)}\right).
 \]
 Indeed substitution gives the hypergeometric equation, and the two
-coefficients at argument one follow from Gauss summation and the
-square-root coefficient (differentiate and use Euler transformation).
+coefficients at argument one follow from Gauss summation
+\cite[Eq.~15.4.20]{DLMF} and the square-root coefficient
+(differentiate and use Euler's transformation \cite[\S 15.8]{DLMF}).
 The derivative divided by value is \(-\mu_s(k)\) as used in
 Appendix~\ref{appE}. On the whole half-plane \(F_s\) is the
 decaying solution at infinity for real \(s>1\).
@@ -2109,13 +2136,16 @@ and
  \Phi_d(0)=d,\quad \Phi_d'=v_d.
 \]
 
-For details the elementary plane kernel is
+The plane resolvent kernel is
 \[
  G_N(r)=\frac1{2\pi\sqrt2}\int_r^\infty
  \frac{e^{-Nt}}{\sqrt{\cosh t-\cosh r}}\,dt .
 \]
-This is the standard integral for \(Q_{N-1/2}(\cosh r)/(2\pi)\),
-or follows by the radial resolvent ODE with logarithmic singularity
+For the integral representation see Marklof's lecture notes
+\cite[Eqs.~(55) and (58)]{M}, with \(\rho=-\mathrm i N\) and the
+opposite resolvent sign convention. The formula for
+\(Q_{N-1/2}(\cosh r)/(2\pi)\) also follows from the radial
+resolvent ODE with logarithmic singularity
 \(-\log r/(2\pi)\) and decay at infinity. Substituting \(t=r+w\)
 gives the bound \(C N^{-1/2}e^{-Nr}/\sqrt{\sinh r}\) for \(r>0\).
 On a complex neighborhood of each fixed positive interval of \(r\)
@@ -2293,7 +2323,7 @@ standard & \(\mathbb R\) & \(0,1/2\) & \(1/3,2/3\) & \(0[2]\) & \(1,0\)\\
 \(--\) & \(\mathbb R\) & \(1/2\) & \(1/2\) & \(0\) & \(0,0\)\\
 quaternion line & \(\mathbb H\) & \(1/4[2],3/4[2]\) & \(1/4[2],3/4[2]\) & \(0[4]\) & \(0,0\)\\
 \(C_3:1\) & \(\mathbb R\) & \(0\) & \(0\) & \(0\) & \(1,1\)\\
-rotation plane & \(\mathbb C\) & \(1/3,2/3\) & \(0[2]\) & \(0,0\) & \(0,1\)\\
+rotation plane & \(\mathbb C\) & \(1/3,2/3\) & \(0[2]\) & \(0[2]\) & \(0,1\)\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -2434,8 +2464,11 @@ remove that equality in the base coordinates.
 
 \subsection{Convergence to the weighted graph}
 
-Here is the small-eigenvalue argument for either degeneration, including the
-lower bound. Work on one fixed finite cover. Every lifted cuff has
+The small-spectrum limit below is an equivariant instance of the graph
+comparison studied by Burger \cite{Bu}. We give the argument with the
+vertex areas and the edge weights of these covers.
+
+Fix a finite cover in either degeneration. Every lifted cuff has
 length \(l_e=k_e t\) with fixed \(k_e>0\) (the base weight times the
 order of its holonomy). Let \(m_v\) be the full limiting area of a
 connected cut component and \(n\) the number of these components.
@@ -2644,20 +2677,47 @@ points. The contour arguments, asymptotic estimates and genericity
 conclusions are proved analytically.
 
 \section*{Author contributions and use of AI}
-Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
 
 \begin{thebibliography}{99}
+\bibitem{ALLM}
+T. Aougab, M. Lahn, M. Loving and N. Miller,
+\paper{10.1007/s00208-025-03103-y}{Unmarked simple length spectral rigidity for covers},
+Math. Ann. \textbf{392} (2025), no.~1, 861--898.
+\bibitem{BM}
+G. C. Brito and M. A. M. Marrocos,
+\href{https://arxiv.org/abs/2602.12884}{\emph{On the generic Simplicity of the spectrum for Connection Laplacian and \(G\)-simplicity on Principal Bundles}},
+arXiv:2602.12884 (2026).
+\bibitem{Bu}
+M. Burger, \paper{10.1007/BF02571252}{Small eigenvalues of Riemann surfaces and graphs},
+Math. Z. \textbf{205} (1990), no.~1, 395--420.
 \bibitem{B}
 P. Buser, \paper{10.1007/978-0-8176-4992-0}{Geometry and Spectra of Compact Riemann Surfaces},
 Modern Birkh\"auser Classics, Birkh\"auser, Boston, 2010.
+\bibitem{H}
+J. Helminen, \emph{Recovering spin structures and flat holonomy from controlled hyperbolic spectra},
+preprint (2026), \doi{24988170}.
+\bibitem{J}
+C. M. Judge, \paper{10.1007/s00039-002-8239-7}{Tracking eigenvalues to the frontier of moduli space II: Limits for eigenvalue branches},
+Geom. Funct. Anal. \textbf{12} (2002), no.~1, 93--120.
 \bibitem{K}
 T. Kato, \paper{10.1007/978-3-642-66282-9}{Perturbation Theory for Linear Operators},
 Classics in Mathematics, Springer, Berlin, 1995.
+\bibitem{M}
+J. Marklof, \href{https://people.maths.bris.ac.uk/~majm/bib/selberg.pdf\#page=11}{\emph{Selberg's Trace Formula: An Introduction}},
+lecture notes, pp.~10--11.
+\bibitem{MS}
+E. Morozov and E. Shelukhin,
+\href{https://arxiv.org/abs/2611.15832}{\emph{Generic equivariant simplicity of the spectrum of Laplace-type operators with finite symmetry}},
+arXiv:2611.15832 (2026).
 \bibitem{DLMF}
 F. W. J. Olver et al.\ (eds.), \href{https://dlmf.nist.gov/}{\emph{NIST Digital Library of Mathematical Functions}},
 \href{https://dlmf.nist.gov/5.5}{\S 5.5},
-\href{https://dlmf.nist.gov/14.12}{\S 14.12} and
+\href{https://dlmf.nist.gov/15.4\#E20}{Eq.~15.4.20} and
 \href{https://dlmf.nist.gov/15.8}{\S 15.8}.
+\bibitem{PWC}
+Q. Peng and P. Wu, \emph{Generic absence of Maass cusp forms on finite covers unramified after filling and in finite-image unitary bundles with an ordinary cusp},
+preprint (2026), \doi{25736470}.
 \bibitem{PW}
 Q. Peng and P. Wu, \emph{Generic Simplicity of the Scalar Laplace Spectrum on Closed Hyperbolic Surfaces of Every Genus at Least Three},
 preprint (2026), \doi{25737137}.
@@ -2670,6 +2730,9 @@ Ann. of Math. (2) \textbf{121} (1985), no.~1, 169--186.
 \bibitem{U}
 K. Uhlenbeck, \paper{10.2307/2374041}{Generic properties of eigenfunctions},
 Amer. J. Math. \textbf{98} (1976), no.~4, 1059--1078.
+\bibitem{Wo}
+S. A. Wolpert, \paper{10.1007/BF02100601}{Spectral limits for hyperbolic surfaces, II},
+Invent. Math. \textbf{108} (1992), no.~1, 91--129.
 \bibitem{WP}
 P. Wu and Q. Peng, \emph{Generic Simplicity of the Scalar Laplacian Spectrum on Closed Hyperbolic Surfaces of Genus Two},
 preprint (2026), \doi{25704465}.

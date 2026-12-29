@@ -2,7 +2,9 @@
 
 Qian Peng and Peiwei Wu · December 29, 2026
 
-[Read the paper](main.pdf) · [LaTeX source](main.tex) · [Verification script](verify.py) · [Citation](CITATION.cff)
+**v1.0.1 archive** · [Read the paper](main.pdf) · [LaTeX source](main.tex) · [Verification script](verify.py) · [Citation](CITATION.cff) · [Checksums](SHA256SUMS.txt)
+
+Zenodo · [Concept 25738084 (all versions)](https://doi.org/10.5281/zenodo.25738084) · [v1.0.0 record, 10.5281/zenodo.25738085](https://doi.org/10.5281/zenodo.25738085)
 
 ## Results
 
@@ -35,7 +37,7 @@ Build the paper with Tectonic.
 tectonic main.tex
 ~~~
 
-To verify the distributed files, run the following command before rebuilding the PDF. A new build can change PDF metadata.
+The manifest covers the paper, source, verification script, README and citation file. Run the checksum check before rebuilding the PDF, since a new build can change its metadata.
 
 ~~~sh
 shasum -a 256 -c SHA256SUMS.txt
