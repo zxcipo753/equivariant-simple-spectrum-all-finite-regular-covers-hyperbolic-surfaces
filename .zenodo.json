@@ -1,0 +1,27 @@
+{
+  "title": "Equivariant simplicity of the Laplacian on all finite regular covers of generic closed hyperbolic surfaces",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-29",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    }
+  ],
+  "description": "For a generic closed hyperbolic surface of genus at least three, every real Laplace eigenspace on every connected finite regular unbranched cover is irreducible under the deck group. A single residual set of full measure in marked Teichmüller space works for all covers with the pullback metric. In genus two a fixed finite regular cover has a reducible eigenspace for every base metric. We follow a hypothetical repeated eigenvalue while pinching one separating geodesic. Comparing two continuations of the collar solutions transfers the repetition to independent changes of finitely many Fourier modes, each shared by all sheets. At negative energy, the distances and endpoints of geodesic returns distinguish enough entries of the resolvent to contradict this repetition. On the same generic set, two finite covers are isospectral exactly when their permutation characters agree in a common regular refinement.",
+  "keywords": [
+    "hyperbolic surfaces",
+    "Teichmüller space",
+    "Laplace spectrum",
+    "finite regular covers",
+    "equivariant simplicity",
+    "isospectrality"
+  ],
+  "language": "eng"
+}
